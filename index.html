@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b12">
+  <meta name="description" content="Glyphbound is a minimalist memory game. Match the glyphs, build your streak, and beat your best run.">
+  <title>Glyphbound — Memory, remastered</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Glyphbound home"><span class="brand-mark">✳</span><span>glyphbound<span class="brand-dot">.</span></span></a>
+      <div class="top-actions">
+        <span class="status"><i></i> DAILY BRAIN TRAINING</span>
+        <button class="icon-button" id="sound-toggle" aria-label="Toggle sound" title="Toggle sound">♫</button>
+      </div>
+    </header>
+
+    <section class="intro">
+      <div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE GAME FOR YOUR BIG BRAIN</div>
+      <h1>Find your <span>flow state.</span></h1>
+      <p>Flip the tiles. Learn the pattern. Trust your memory.</p>
+    </section>
+
+    <section class="game-layout" aria-label="Memory game">
+      <aside class="side-panel">
+        <div class="panel-label">YOUR SESSION</div>
+        <div class="stat-block">
+          <span class="stat-name">TIME ELAPSED</span>
+          <strong id="timer">00:00</strong>
+        </div>
+        <div class="stat-block">
+          <span class="stat-name">MOVES MADE</span>
+          <strong id="moves">00</strong>
+        </div>
+        <div class="stat-block">
+          <span class="stat-name">PAIRS FOUND</span>
+          <strong><span id="pairs">0</span><small> / 8</small></strong>
+          <div class="progress-track"><span id="progress"></span></div>
+        </div>
+        <div class="stat-block best-stat">
+          <span class="stat-name">PERSONAL BEST</span>
+          <strong id="best">—</strong>
+          <span class="best-caption" id="best-caption">Your next record starts here.</span>
+        </div>
+        <div class="side-note"><span class="note-icon">✦</span><span>Focus on the symbols, not the clock. The rhythm will come.</span></div>
+      </aside>
+
+      <section class="board-panel">
+        <div class="board-heading">
+          <div><span class="panel-label">THE GRID</span><h2>Round <span id="round">01</span></h2></div>
+          <button id="restart" class="restart-button"><span>↻</span> New game</button>
+        </div>
+        <div id="board" class="board" role="grid" aria-label="Eight pairs of hidden glyph cards"></div>
+        <div class="board-footer"><span><i class="legend-dot"></i> 8 pairs to discover</span><span>NO RUSH. JUST RECALL.</span></div>
+      </section>
+    </section>
+
+    <footer class="realm-footer">
+      <div class="footer-project">
+        <span class="footer-name">GLYPHBOUND</span>
+        <span class="footer-copyright">© 2026 GLYPHBOUND. ALL RIGHTS RESERVED.</span>
+      </div>
+      <div class="footer-credit">
+        DESIGNED &amp; DEVELOPED BY
+        <span class="footer-author">SINA REZAEI</span>
+      </div>
+      <div class="footer-brands">
+        <a href="https://starvixdev.github.io/" target="_blank" rel="noopener noreferrer">STARVIXDEV</a>
+        <span class="footer-divider">✦</span>
+        <a href="https://starvixhub.github.io/" target="_blank" rel="noopener noreferrer">STARVIXHUB</a>
+      </div>
+    </footer>
+  </main>
+
+  <div class="modal-backdrop hidden" id="result-modal" role="dialog" aria-modal="true" aria-labelledby="result-title">
+    <div class="result-card">
+      <div class="result-symbol" id="result-symbol">✦</div>
+      <p class="eyebrow centered">GRID COMPLETE</p>
+      <h2 id="result-title">Beautifully done.</h2>
+      <p class="result-copy" id="result-copy">You found every pair.</p>
+      <div class="result-stats"><div><span>TIME</span><strong id="final-time">00:00</strong></div><div><span>MOVES</span><strong id="final-moves">00</strong></div><div><span>ACCURACY</span><strong id="final-accuracy">100%</strong></div></div>
+      <button id="play-again" class="primary-button">Play another round <span>↗</span></button>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
