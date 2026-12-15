@@ -12,9 +12,9 @@ Glyphbound combines a distinctive fantasy-inspired visual identity with a classi
 
 The experience focuses on simplicity, responsiveness, visual consistency, and smooth gameplay, all built with native web technologies.
 
-\<p align="center">
-&#x20; \<img src="Glyphbound-Memory-Matching-Game.png" alt="Glyphbound Memory Matching Game Screenshot" width="100%">
-\</p>
+<p align="center">
+&#x20; <img src="Glyphbound-Memory-Matching-Game.png" alt="Glyphbound Memory Matching Game Screenshot" width="100%">
+</p>
 
 ## ✨ Experience
 
