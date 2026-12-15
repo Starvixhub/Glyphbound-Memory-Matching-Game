@@ -1,4 +1,4 @@
-\<p align="center">   \<img src="Neon Glyphbound Memory Game Banner.png" alt="Glyphbound | Neon Memory Matching Game Banner" width="100%"> \</p> 
+<p align="center"><img src="Neon Glyphbound Memory Game Banner.png" alt="Glyphbound | Neon Memory Matching Game Banner" width="100%"></p> 
 
 # GLYPHBOUND | Memory Matching Game
 
